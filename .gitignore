@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Compiled JavaScript
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Logs
+*.log
